@@ -9,7 +9,7 @@ Using the Cisco Smart Install Exploitation Tool (SIET) [NSE script](https://gith
 
 ```nmap <ip_address> -p 4786 --script cisco-siet.nse```
 
-[![Cisco-SMI-Nmap.png](https://bookstack.optivlabs.com/uploads/images/gallery/2022-03/scaled-1680-/NSHciM8r9frAXooT-cisco-smi-nmap.png)](https://bookstack.optivlabs.com/uploads/images/gallery/2022-03/NSHciM8r9frAXooT-cisco-smi-nmap.png)
+
 ## Exploitation
 ### Remote Code Execution (RCE)
 The RCE of [cisco.py](https://github.com/ChristianPapathanasiou/CiscoSmartInstallExploit), connects to the target and attempts to download the configuration file via tftpy.
@@ -57,7 +57,6 @@ except:
 
 ```python3 cisco.py <ip_address>```
 
-[![Cisco-SMI-RCE.png](https://bookstack.optivlabs.com/uploads/images/gallery/2022-03/scaled-1680-/PUstbuf8KMs5k8xV-cisco-smi-rce.png)](https://bookstack.optivlabs.com/uploads/images/gallery/2022-03/PUstbuf8KMs5k8xV-cisco-smi-rce.png)
 
 ### Smart Install Exploitation Tool
 The SIET can be leverage to upload and download conifiguration files with a TFTP server. The author of this tool recently converted the Python2 project to Python3.
